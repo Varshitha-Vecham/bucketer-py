@@ -32,7 +32,7 @@ def test_bucketing_by_health():
   assert(counts["failed"] == 1)
 
   # Test both sides of 83% and 63%, including the exact boundary values
-  boundary_counts = count_batteries_by_health([100, 99, 76, 75])
+  boundary_counts = count_batteries_by_health([100, 99.6, 76, 75.6])
   assert(boundary_counts["healthy"] == 1)
   assert(boundary_counts["exchange"] == 2)
   assert(boundary_counts["failed"] == 1)
